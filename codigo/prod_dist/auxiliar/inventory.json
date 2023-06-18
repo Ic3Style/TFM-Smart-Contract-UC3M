@@ -1,0 +1,134 @@
+[
+    {
+        "id": 1,
+        "n_stock": 20000,
+        "name": "Ladrillo de cerámica 5x10x20 cm",
+        "price": 0.25
+    },
+    {
+        "id": 2,
+        "n_stock": 18000,
+        "name": "Ladrillo de cerámica 7x14x28 cm",
+        "price": 0.35
+    },
+    {
+        "id": 3,
+        "n_stock": 17000,
+        "name": "Ladrillo de cerámica 10x20x20 cm",
+        "price": 0.45
+    },
+    {
+        "id": 4,
+        "n_stock": 15000,
+        "name": "Ladrillo de cerámica 12x25x25 cm",
+        "price": 0.55
+    },
+    {
+        "id": 5,
+        "n_stock": 15000,
+        "name": "Ladrillo de cerámica perforado 5x10x20 cm",
+        "price": 0.30
+    },
+    {
+        "id": 6,
+        "n_stock": 14000,
+        "name": "Ladrillo de cerámica perforado 7x14x28 cm",
+        "price": 0.40
+    },
+    {
+        "id": 7,
+        "n_stock": 12000,
+        "name": "Ladrillo de cerámica perforado 10x20x20 cm",
+        "price": 0.50
+    },
+    {
+        "id": 8,
+        "n_stock": 10000,
+        "name": "Ladrillo de cerámica perforado 12x25x25 cm",
+        "price": 0.60
+    },
+    {
+        "id": 9,
+        "n_stock": 10000,
+        "name": "Ladrillo de hormigón 5x10x20 cm",
+        "price": 0.20
+    },
+    {
+        "id": 10,
+        "n_stock": 8000,
+        "name": "Ladrillo de hormigón 7x14x28 cm",
+        "price": 0.30
+    },
+    {
+        "id": 10,
+        "n_stock": 7000,
+        "name": "Ladrillo de hormigón 10x20x20 cm",
+        "price": 0.40
+    },
+    {
+        "id": 10,
+        "n_stock": 6000,
+        "name": "Ladrillo de hormigón 12x25x25 cm",
+        "price": 0.50
+    },
+    {
+        "id": 11,
+        "n_stock": 15000,
+        "name": "Tornillo de cabeza plana 5mm",
+        "price": 0.10
+      },
+      {
+        "id": 12,
+        "n_stock": 17000,
+        "name": "Tornillo de cabeza plana 8mm",
+        "price": 0.15
+      },
+      {
+        "id": 13,
+        "n_stock": 16000,
+        "name": "Tornillo de cabeza hexagonal 6mm",
+        "price": 0.12
+      },
+      {
+        "id": 14,
+        "n_stock": 18000,
+        "name": "Tornillo de cabeza hexagonal 8mm",
+        "price": 0.18
+      },
+      {
+        "id": 15,
+        "n_stock": 15500,
+        "name": "Tornillo autorroscante de cabeza plana 5mm",
+        "price": 0.14
+      },
+      {
+        "id": 16,
+        "n_stock": 16500,
+        "name": "Tornillo autorroscante de cabeza plana 8mm",
+        "price": 0.20
+      },
+      {
+        "id": 17,
+        "n_stock": 10000,
+        "name": "Tornillo autoperforante 3.5x25mm",
+        "price": 0.02
+      },
+      {
+        "id": 18,
+        "n_stock": 8000,
+        "name": "Tornillo autoperforante 3.9x45mm",
+        "price": 0.04
+      },
+      {
+        "id": 19,
+        "n_stock": 12000,
+        "name": "Tornillo para madera 4.0x30mm",
+        "price": 0.03
+      },
+      {
+        "id": 20,
+        "n_stock": 15000,
+        "name": "Tornillo para madera 5.0x50mm",
+        "price": 0.06
+      }
+]
