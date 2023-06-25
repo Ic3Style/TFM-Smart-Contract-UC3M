@@ -42,6 +42,13 @@ App = {
 
         App.MainContract = await App.contracts.MainContract.deployed()
 
+    },
+
+    createOrder: async (stock, num) => {
+        const result = await App.MainContract.createOrder(stock, num, {
+            from: App.account
+        })
+        console.log(result.logs[0].args)
     }
 
 }

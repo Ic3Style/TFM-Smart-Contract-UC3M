@@ -7,10 +7,7 @@
     <link rel="stylesheet" href="/libs/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="./main.css">
 
-    <script src="./libs/@truffle/contract/browser-dist/truffle-contract.min.js"></script>
-    <script src="./app.js"></script>
-    <script src="./ui.js"></script>
-    
+
     <title>TEST WEB</title>
 </head>
 <body>
@@ -23,6 +20,26 @@
                     <span>Wallet</span>
                     <span>12312341341</span>
                 </div>
+
+                <form id="orderForm" class="card card-body bg-dark">
+                    <h4>Crea tu pedido</h4>
+                    <input
+                        type="text"
+                        id="id_stock"
+                        class="form-control bg-dark border-0 rounded-0 text-light my-4"
+                        placeholder="Escribe el ID del material que desees"
+                        autofocus
+                    />
+                    <input
+                        type="text"
+                        id="num_stock"
+                        class="form-control bg-dark border-0 rounded-0 text-light my-4"
+                        placeholder="Escribe el numero de unidades"
+                        autofocus
+                        />
+                    <button class="btn btn-primary">save</button>
+                </form>
+
             </div>
             <div class="col-md-8 bg-dark" >
                 <div class="card bg-dark">
@@ -32,6 +49,10 @@
         </div>
     </div>
 
+    <!--SCRIPTS--->
+    <script src="./libs/@truffle/contract/browser-dist/truffle-contract.min.js"></script>
+    <script src="./app.js"></script>
+    <script src="./ui.js"></script>
     
 </body>
 </html>
