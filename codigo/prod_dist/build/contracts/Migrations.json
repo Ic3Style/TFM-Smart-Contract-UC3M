@@ -1910,15 +1910,21 @@
     "version": "0.8.6+commit.11564f7e.Emscripten.clang"
   },
   "networks": {
+    "1337": {
+      "events": {},
+      "links": {},
+      "address": "0x1B349fd804a168a0Bf5493CC7ef4DFf05bd9d597",
+      "transactionHash": "0x5704154ca348ee42ba50adc74c2712b6a92ca168e7d0f63b1f4b55b5a929b011"
+    },
     "5777": {
       "events": {},
       "links": {},
-      "address": "0x40247A45cbC8aE5C281A112F6D39393339200470",
-      "transactionHash": "0x041a7ef88c086b6d5055bbd91aac5f4cbbc7a7aa9ae1218caa01e52de9fe9e19"
+      "address": "0x7A40b4d62748395a6ac4Dc4424A9B829E86a9e7b",
+      "transactionHash": "0x0ca6cd2ae7322f06745cf7c7e8455a3e79c6afd3f290b1e8da50fdb30da7d06f"
     }
   },
   "schemaVersion": "3.4.13",
-  "updatedAt": "2023-06-18T12:10:47.686Z",
+  "updatedAt": "2023-06-25T17:38:59.307Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",
