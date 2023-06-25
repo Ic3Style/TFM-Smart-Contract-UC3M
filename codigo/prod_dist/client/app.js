@@ -5,6 +5,7 @@ App = {
     init: () => {
         console.log('Loaded')
         App.loadEthereum()
+        App.loadAccount()
         App.loadContracts()
     },
 
@@ -20,6 +21,12 @@ App = {
         else {
             console.log('No se ha encontrado un browser ethereum. Prueba instalando Metamask')
         }
+    },
+
+    loadAccount: async () => {
+        const accounts = await window.ethereum.request({method: 'eth_requestAccounts'})
+        console.log(accounts)
+        App.account = accounts[0]
     },
 
     loadContracts: async () => {
