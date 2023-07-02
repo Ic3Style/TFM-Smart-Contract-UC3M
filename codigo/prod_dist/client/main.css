@@ -10,3 +10,8 @@ body {
 .grey-text{
     color: gray;
 }
+
+.centerAll{
+    justify-content: center;
+    align-items: center;
+}

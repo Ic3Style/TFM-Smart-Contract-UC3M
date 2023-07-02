@@ -2,11 +2,14 @@ App = {
 
     contracts: {},
     
-    init: () => {
+    init: async () => {
         console.log('Loaded')
-        App.loadEthereum()
-        App.loadAccount()
-        App.loadContracts()
+        await App.loadEthereum()
+        await App.loadAccount()
+        await App.loadContracts()
+        App.render()
+        App.renderOrders()
+        App.renderItems()
     },
 
     loadEthereum: async () => {
@@ -41,6 +44,39 @@ App = {
         App.contracts.MainContract.setProvider(App.web3Provider)
 
         App.MainContract = await App.contracts.MainContract.deployed()
+
+    },
+
+    render: () => {
+        document.getElementById("wallet_id").innerText = App.account
+    },
+
+    renderOrders: async () => {
+        const orderCounter = await App.MainContract.orderCounter()
+        const orderCounterNum = orderCounter.toNumber()
+
+        for(let i = 1; i <= orderCounterNum; i++){
+            const order = await App.MainContract.Orders(i)
+
+            console.log(order)
+        }
+
+
+        console.log(orderCounterNum)
+    },
+
+    renderItems: async () => {
+
+        const itemCounter = await App.MainContract.itemCounter
+        //const itemCounterNum = itemCounter.toNumber()
+
+        console.log(itemCounter)
+
+        /*for(let i = 1; i <= 20; i++){
+            const Item = await App.MainContract.Items(i)
+
+            console.log(Item)
+        }*/
 
     },
 
