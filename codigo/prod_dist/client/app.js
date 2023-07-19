@@ -28,6 +28,7 @@ App = {
 
     loadAccount: async () => {
         const accounts = await window.ethereum.request({method: 'eth_requestAccounts'})
+        console.log("Accounts Loaded:")
         console.log(accounts)
         App.account = accounts[0]
     },
@@ -36,7 +37,7 @@ App = {
 
         const res = await fetch("MainContract.json")
         const MainContractJSON = await res.json()
-        console.log('Contratos cargados a Metamask')
+        console.log('Contratos cargados a Metamask:')
         console.log(MainContractJSON)
 
         App.contracts.MainContract = TruffleContract(MainContractJSON)
@@ -54,29 +55,72 @@ App = {
     renderOrders: async () => {
         const orderCounter = await App.MainContract.orderCounter()
         const orderCounterNum = orderCounter.toNumber()
+        console.log("Orders created: ")
+
+        let html = ''
 
         for(let i = 1; i <= orderCounterNum; i++){
             const order = await App.MainContract.Orders(i)
 
-            console.log(order)
+            const orderId = order[0]
+            const orderOwner = order[1]
+            const orderIdStock = order[2]
+            const orderNum = order[3]
+            const orderState = order[4]
+            const orderCreatedAt = order[5]
+            const orderDone = order[6] 
+
+            let OrderElement = `
+            <div class = "card rounded-0 mb-2 order">
+                <span>Order ID: ${orderId}</span>
+                <span>Owner: ${orderOwner}</span>
+                <span>Stock ID: ${orderIdStock} </span>
+                <span>Unidades: ${orderNum}</span>
+                <span>Estado: ${orderState} </span>
+                <span>Creado: ${orderCreatedAt} </span>
+            </div>
+        `
+            html += OrderElement;
+            //console.log(order)
         }
 
+        
+        document.querySelector('#orderList').innerHTML = html;
 
+        console.log("Orders counter: ")
         console.log(orderCounterNum)
     },
 
     renderItems: async () => {
 
-        const itemCounter = await App.MainContract.itemCounter
-        //const itemCounterNum = itemCounter.toNumber()
+        const itemCounter = await App.MainContract.itemCounter()
+        const itemCounterNum = itemCounter.toNumber()
 
-        console.log(itemCounter)
+        console.log("Item counter: " + itemCounterNum)
 
-        /*for(let i = 1; i <= 20; i++){
+        let html = ''
+
+        for(let i = 0; i <= 19; i++){
             const Item = await App.MainContract.Items(i)
 
-            console.log(Item)
-        }*/
+            const ItemId = Item[0]
+            const ItemName = Item[1]
+            const ItemStock = Item[2]
+            const ItemPrice = Item[3]
+
+            let ItemElement = `
+                <div class = "card rounded-0 mb-2 item">
+                    <span>${ItemName}</span>
+                    <span>Stock: ${ItemStock} uds</span>
+                    <span>Precio: ${ItemPrice} €</span>
+                </div>
+            `
+
+            html += ItemElement;
+            //console.log(Item)
+        }
+
+        document.querySelector('#itemList').innerHTML = html;
 
     },
 
@@ -84,6 +128,7 @@ App = {
         const result = await App.MainContract.createOrder(stock, num, {
             from: App.account
         })
+        console.log("Order created: ")
         console.log(result.logs[0].args)
     }
 

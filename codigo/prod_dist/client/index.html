@@ -14,14 +14,14 @@
     <div class="container py-5">
         <div class="row">
             <div class="col-md-4">
-                <div class="card bg-dark centerAll">
-                    <h1>DApp</h1>
-                    <h6 class="grey-text">Decentralized App</h6>
-                    <span>Wallet</span>
+                <div class="card bg-dark centerAll titles">
+                    <h1>Materiales S.C.</h1>
+                    <h6 class="grey-text">TMF Blockchain</h6>
+                    <span>Tú Wallet:</span>
                     <span id="wallet_id">12312341341</span>
                 </div>
 
-                <form id="orderForm" class="card card-body bg-dark centerAll">
+                <form id="orderForm" class="card card-body bg-dark centerAll titles">
                     <h4>Crea tu pedido</h4>
                     <input
                         type="text"
@@ -40,10 +40,18 @@
                     <button class="btn btn-primary">save</button>
                 </form>
 
+                <div class="card bg-dark centerAll titles">
+                    <h3>Tus Pedidos</h3>
+
+                    <div id="orderList"></div>
+                </div>
+
             </div>
-            <div class="col-md-8 bg-dark" >
-                <div class="card bg-dark centerAll">
-                    LISTA DE ÓRDENES
+            <div class="col-md-8 bg-dark itemContainer" >
+                <div class="card bg-dark centerAll itemWindow">
+                    <h2>MATERIALES DISPONIBLES</h2>
+
+                    <div id="itemList" class="list"></div>
                 </div>
             </div>
         </div>
