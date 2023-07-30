@@ -51,9 +51,10 @@ body {
 
 #orderList{
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 200%;
+    width: 100%;
 }
 
 .titles{

@@ -57,6 +57,9 @@ App = {
         const orderCounterNum = orderCounter.toNumber()
         console.log("Orders created: ")
 
+        //const ownerAccount = await App.account
+        //console.log("ownerAccount: " +ownerAccount)
+
         let html = ''
 
         for(let i = 1; i <= orderCounterNum; i++){
@@ -64,11 +67,16 @@ App = {
 
             const orderId = order[0]
             const orderOwner = order[1]
+
+            //console.log("ownerOrder: " +orderOwner)
+
             const orderIdStock = order[2]
             const orderNum = order[3]
             const orderState = order[4]
             const orderCreatedAt = order[5]
             const orderDone = order[6] 
+
+            //if(orderOwner == ownerAccount){}
 
             let OrderElement = `
             <div class = "card rounded-0 mb-2 order">
@@ -81,6 +89,8 @@ App = {
             </div>
         `
             html += OrderElement;
+
+            
             //console.log(order)
         }
 
