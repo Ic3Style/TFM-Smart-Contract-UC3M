@@ -24,6 +24,7 @@ contract MainContract {
         uint256 createdAt,
         bool done
     );
+    event LogMessage(string message);
 
     struct Item {
         uint256 id_stock; //Identificador único del producto
@@ -33,6 +34,7 @@ contract MainContract {
     }
 
     event OrderToggledDone(uint256 id, bool done);
+    event StockCheckFailed(uint256 _id_stock, uint256 _num);
 
     mapping(uint256 => Order) public Orders;
     mapping(uint256 => Item) public Items;
@@ -67,6 +69,11 @@ contract MainContract {
     function createOrder(uint256 _id_stock, uint256 _num)
         public
     {
+        if (!checkStock(_id_stock, _num)) {
+            emit StockCheckFailed(_id_stock, _num); //FALTA IMPLEMENTAR QUE ESCUCHE EL EVENTO Y LO MUESTRE POR PANTALLA
+            emit LogMessage("Stock Insuficiente");
+            return;
+        }
         orderCounter++;
         Orders[orderCounter] = Order(
             orderCounter,
@@ -86,6 +93,8 @@ contract MainContract {
             block.timestamp,
             false
         );
+
+        updateStock(_id_stock, _num);
     }
 
     function toggleDone(uint256 _id) public {
@@ -105,6 +114,26 @@ contract MainContract {
 
         itemCounter++;
     }
+
+    function checkStock(uint256 _id_stock, uint256 _num) public returns (bool) {
+        Item memory itemAux = Items[_id_stock];
+        uint256 stockAux = itemAux.stock;
+        emit LogMessage("Entrando en funcion checkStock");
+
+
+        if (_num > stockAux) {
+            return false;
+        }
+
+        return true;
+    }
+
+    function updateStock(uint256 _id_stock, uint256 _num) internal {
+        Item storage itemAux = Items[_id_stock];
+        itemAux.stock -= _num;
+        Items[_id_stock] = itemAux;
+    }
+
 }
 
 
