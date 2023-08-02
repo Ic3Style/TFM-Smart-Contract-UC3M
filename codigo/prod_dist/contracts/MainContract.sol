@@ -134,6 +134,36 @@ contract MainContract {
         Items[_id_stock] = itemAux;
     }
 
+    function changeOrderStatus(uint256 _orderId) internal returns (bool){
+        if(orderCounter > _orderId || _orderId < 0){
+            emit LogMessage("Order ID out of bounds");
+            return false;
+        }
+
+        Order storage orderAux = Orders[_orderId];
+        string memory newState;
+        string memory currentState = orderAux.state;
+        
+        
+        if (keccak256(abi.encodePacked(currentState)) == keccak256(abi.encodePacked("New"))) {
+            newState = "Confirmando pedido";
+        } else if (keccak256(abi.encodePacked(currentState)) == keccak256(abi.encodePacked("Confirmando pedido"))) {
+            newState = "En almacen";
+        } else if (keccak256(abi.encodePacked(currentState)) == keccak256(abi.encodePacked("En almacen"))) {
+            newState = "En camino";
+        } else if (keccak256(abi.encodePacked(currentState)) == keccak256(abi.encodePacked("En camino"))) {
+            newState = "Entregado";
+            orderAux.done = true;
+        } else {
+            emit LogMessage("Invalid state");
+            return false;
+        }
+
+        orderAux.state = currentState;
+        Orders[_orderId] = orderAux;
+        return true;
+    }
+
 }
 
 
