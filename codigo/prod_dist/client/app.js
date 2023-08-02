@@ -61,6 +61,7 @@ App = {
         //console.log("ownerAccount: " +ownerAccount)
 
         let html = ''
+        let html2 = ''
 
         for(let i = 1; i <= orderCounterNum; i++){
             const order = await App.MainContract.Orders(i)
@@ -87,15 +88,18 @@ App = {
                 <span>Estado: ${orderState} </span>
                 <span>Creado: ${orderCreatedAt} </span>
             </div>
-        `
+        `   
+            if(orderDone)
+            html2 += OrderElement
+            else
             html += OrderElement;
 
-            
             //console.log(order)
         }
 
         
         document.querySelector('#orderList').innerHTML = html;
+        document.querySelector('#orderListDone').innerHTML = html2;
 
         console.log("Orders counter: ")
         console.log(orderCounterNum)
