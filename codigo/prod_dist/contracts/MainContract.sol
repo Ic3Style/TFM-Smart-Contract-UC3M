@@ -134,8 +134,8 @@ contract MainContract {
         Items[_id_stock] = itemAux;
     }
 
-    function changeOrderStatus(uint256 _orderId) internal returns (bool){
-        if(orderCounter > _orderId || _orderId < 0){
+    function changeOrderStatus(uint256 _orderId) public returns (bool){
+        if(orderCounter < _orderId || _orderId < 0){
             emit LogMessage("Order ID out of bounds");
             return false;
         }
@@ -159,7 +159,7 @@ contract MainContract {
             return false;
         }
 
-        orderAux.state = currentState;
+        orderAux.state = newState;
         Orders[_orderId] = orderAux;
         return true;
     }

@@ -140,6 +140,13 @@ App = {
         })
         console.log("Order created: ")
         console.log(result.logs[0].args)
+    },
+
+    changeOrderStatus: async (orderID) => {
+        const result = await App.MainContract.changeOrderStatus(orderID, {
+            from: App.account
+        })
+        console.log("Status changed")
     }
 
 }
