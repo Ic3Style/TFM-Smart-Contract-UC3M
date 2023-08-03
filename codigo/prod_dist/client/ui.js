@@ -22,3 +22,41 @@
     App.changeOrderStatus(statusForm["id_order"].value);
  })
 
+ function handleItemClick(itemId) {
+
+    const item = document.querySelector("#item-"+itemId);
+    const itemName = item.children[0].innerHTML;
+    const itemStock = item.children[1].innerHTML;
+    const itemPrice = item.children[2].innerHTML;
+
+
+    /*
+    let htmlPopUP = `
+        <div id="popOrder" class = "card rounded-0 mb-2 item" ">
+            <span>${itemName}</span>
+            <span>Stock Disponible: ${itemStock}</span>
+            <span>Precio Unitario: ${itemPrice}</span>
+        </div>
+        `
+    */
+
+    document.querySelector('#popItemName').innerHTML = itemName;
+    document.querySelector('#popItemStock').innerHTML = "Stock Disponible: "+itemStock.slice(6);
+    document.querySelector('#popItemPrice').innerHTML = "Precio Unitario: "+itemPrice.slice(7);
+    
+    console.log(`Se hizo clic en el elemento con ID: ${itemId}`);
+
+    
+    //console.log(item);
+    openModal()
+
+}
+
+function openModal() {
+    document.getElementById('popUPBG').style.display = 'flex';
+  }
+  
+function closeModal() {
+    document.getElementById('popUPBG').style.display = 'none';
+ }
+

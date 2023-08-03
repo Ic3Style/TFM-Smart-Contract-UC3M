@@ -122,8 +122,10 @@ App = {
             const ItemStock = Item[2]
             const ItemPrice = Item[3]
 
+            const itemElementId = `item-${ItemId}`;
+
             let ItemElement = `
-                <div class = "card rounded-0 mb-2 item">
+                <div id="${itemElementId}" class = "card rounded-0 mb-2 item" onclick="handleItemClick(${ItemId})">
                     <span>${ItemName}</span>
                     <span>Stock: ${ItemStock} uds</span>
                     <span>Precio: ${ItemPrice} €</span>
