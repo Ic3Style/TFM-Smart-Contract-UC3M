@@ -77,16 +77,13 @@ App = {
             const orderCreatedAt = order[5]
             const orderDone = order[6] 
 
-            const item = document.querySelector("#item-"+order[2])
-            const itemName = item.children[0].innerHTML
-
             //if(orderOwner == ownerAccount){}
 
             let OrderElement = `
             <div class = "card rounded-0 mb-2 order">
                 <span>Order ID: ${orderId}</span>
                 <span>Owner: ${orderOwner}</span>
-                <span>Producto: ${itemName} </span>
+                <span>Producto: ${orderIdStock} </span>
                 <span>Unidades: ${orderNum}</span>
                 <span>Estado: ${orderState} </span>
                 <span>Creado: ${orderCreatedAt} </span>
@@ -106,6 +103,11 @@ App = {
 
         console.log("Orders counter: ")
         console.log(orderCounterNum)
+    },
+
+    renderName: async (id) => { //FALTA POR IMPLEMENTAR
+        const item = document.querySelector("#item-"+id)
+        const itemName = item.children[0].innerHTML
     },
 
     renderItems: async () => {

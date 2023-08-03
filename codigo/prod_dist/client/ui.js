@@ -34,6 +34,7 @@
     
 
     App.createOrder( itemID, orderFormPOP["num_stock"].value);
+    closeModal();
  })
 
  function handleItemClick(itemId) {
