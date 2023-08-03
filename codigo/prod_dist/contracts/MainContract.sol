@@ -40,7 +40,7 @@ contract MainContract {
     mapping(uint256 => Item) public Items;
 
     constructor() {
-    createOrder(1, 1);
+    //createOrder(1, 1);
     
     // Agregar 20 Items de Material de Construcción
     createItem("Ladrillos (19x6x9 cm)", 10000, 1); // Ejemplo: 10000 ladrillos a 0.5 euros cada uno

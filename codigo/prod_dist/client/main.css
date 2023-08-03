@@ -107,6 +107,8 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+
+    display: none;
   }
   
   #popUPContainer {
@@ -128,4 +130,12 @@ body {
   #popUPContainer p {
     font-size: 18px;
     margin-bottom: 10px;
+  }
+
+  #popItemID{
+    display: none;
+  }
+
+  #orderForm{
+    display: none;
   }

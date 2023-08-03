@@ -1,5 +1,6 @@
  const orderForm = document.querySelector("#orderForm")
  const statusForm = document.querySelector("#changeStatusForm")
+ const orderFormPOP = document.querySelector("#orderFormPOP")
 
  orderForm.addEventListener("submit", e => {
     e.preventDefault()
@@ -22,6 +23,19 @@
     App.changeOrderStatus(statusForm["id_order"].value);
  })
 
+ orderFormPOP.addEventListener("submit", e => {
+    e.preventDefault()
+
+    const itemID = document.querySelector("#popItemID").innerHTML
+
+    console.log(
+        "Creando pedido para Item: "+itemID
+    )
+    
+
+    App.createOrder( itemID, orderFormPOP["num_stock"].value);
+ })
+
  function handleItemClick(itemId) {
 
     const item = document.querySelector("#item-"+itemId);
@@ -40,6 +54,7 @@
         `
     */
 
+    document.querySelector('#popItemID').innerHTML = itemId;
     document.querySelector('#popItemName').innerHTML = itemName;
     document.querySelector('#popItemStock').innerHTML = "Stock Disponible: "+itemStock.slice(6);
     document.querySelector('#popItemPrice').innerHTML = "Precio Unitario: "+itemPrice.slice(7);
