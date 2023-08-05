@@ -78,17 +78,18 @@ App = {
             const orderDone = order[6] 
 
             const itemName = await App.renderName(orderIdStock)
+            const date = await App.renderDate(orderCreatedAt)
 
             //if(orderOwner == ownerAccount){}
-
+            //<span>Owner: ${orderOwner}</span>
             let OrderElement = `
             <div class = "card rounded-0 mb-2 order">
                 <span>Order ID: ${orderId}</span>
-                <span>Owner: ${orderOwner}</span>
+
                 <span>${itemName} </span>
                 <span>Unidades: ${orderNum}</span>
                 <span>Estado: ${orderState} </span>
-                <span>Creado: ${orderCreatedAt} </span>
+                <span>Creado: ${date} </span>
             </div>
         `   
             if(orderDone)
@@ -113,6 +114,23 @@ App = {
         const itemName = item.children[0].innerHTML
 
         return itemName
+    },
+
+    renderDate: async (timestamp) => {
+
+        const date = new Date(timestamp * 1000);
+
+
+        const year = date.getFullYear();
+        const month = date.getMonth() + 1; 
+        const day = date.getDate();
+        const hour = date.getHours();
+        const minute = date.getMinutes();
+        const second = date.getSeconds();
+        
+        const formattedDate = `${day}/${month}/${year} ${hour}:${minute}:${second}`;
+
+        return formattedDate;
     },
 
     renderItems: async () => {
