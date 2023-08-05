@@ -16569,8 +16569,8 @@
         }
       },
       "links": {},
-      "address": "0xdD9923e1a699Bfb34dEFcA7F5CfEFa20C51Cb3Fa",
-      "transactionHash": "0x996bc51904dd70e8bc71c233968f20cdbfcb93917d363b51db2351080b1abe61"
+      "address": "0x2cE87a33A21473D206eF356776cbbf04AE335637",
+      "transactionHash": "0x642f293b2817bb39c923aa2b04f39e646f37629cac618dd89695ca18eac2c8c8"
     },
     "1377": {
       "events": {},
@@ -16687,7 +16687,7 @@
     }
   },
   "schemaVersion": "3.4.13",
-  "updatedAt": "2023-08-05T17:41:40.480Z",
+  "updatedAt": "2023-08-05T18:25:07.427Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",
