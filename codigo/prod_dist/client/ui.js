@@ -37,12 +37,22 @@
     closeModal();
  })
 
- function handleItemClick(itemId) {
+ async function handleItemClick(itemId) {
+
+    const ethEurRate = await App.getEthEurRate();
+    console.log('Tasa de conversión ETH/EUR:', ethEurRate); 
 
     const item = document.querySelector("#item-"+itemId);
     const itemName = item.children[0].innerHTML;
     const itemStock = item.children[1].innerHTML;
     const itemPrice = item.children[2].innerHTML;
+
+    const auxItemPrice = parseInt(itemPrice.slice(8, -2))
+
+    const ethPrice = (auxItemPrice/ethEurRate).toFixed(6)
+
+    //Llamada a la función para obtener la tasa de conversión
+
 
 
     /*
@@ -58,7 +68,7 @@
     document.querySelector('#popItemID').innerHTML = itemId;
     document.querySelector('#popItemName').innerHTML = itemName;
     document.querySelector('#popItemStock').innerHTML = "Stock Disponible: "+itemStock.slice(6);
-    document.querySelector('#popItemPrice').innerHTML = "Precio Unitario: "+itemPrice.slice(7);
+    document.querySelector('#popItemPrice').innerHTML = "Precio Unitario: "+itemPrice.slice(7) +" / "+ethPrice +" ETH";
     
     console.log(`Se hizo clic en el elemento con ID: ${itemId}`);
 

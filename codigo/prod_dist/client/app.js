@@ -181,7 +181,21 @@ App = {
             from: App.account
         })
         console.log("Status changed")
-    }
+    },
+
+    getEthEurRate: async () =>  {
+        const apiUrl = 'https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=eur';
+      
+        try {
+          const response = await fetch(apiUrl);
+          const data = await response.json();
+          const ethEurRate = data.ethereum.eur;
+          return ethEurRate;
+        } catch (error) {
+          console.error('Error fetching ETH/EUR rate:', error);
+          return null;
+        }
+      }
 
 }
 
