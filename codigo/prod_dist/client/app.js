@@ -8,7 +8,7 @@ App = {
         await App.loadAccount()
         await App.loadContracts()
         App.render()
-        App.renderItems()
+        await App.renderItems()
         App.renderOrders()
     },
 
@@ -77,13 +77,15 @@ App = {
             const orderCreatedAt = order[5]
             const orderDone = order[6] 
 
+            const itemName = await App.renderName(orderIdStock)
+
             //if(orderOwner == ownerAccount){}
 
             let OrderElement = `
             <div class = "card rounded-0 mb-2 order">
                 <span>Order ID: ${orderId}</span>
                 <span>Owner: ${orderOwner}</span>
-                <span>Producto: ${orderIdStock} </span>
+                <span>${itemName} </span>
                 <span>Unidades: ${orderNum}</span>
                 <span>Estado: ${orderState} </span>
                 <span>Creado: ${orderCreatedAt} </span>
@@ -98,6 +100,7 @@ App = {
         }
 
         
+        
         document.querySelector('#orderList').innerHTML = html;
         document.querySelector('#orderListDone').innerHTML = html2;
 
@@ -105,9 +108,11 @@ App = {
         console.log(orderCounterNum)
     },
 
-    renderName: async (id) => { //FALTA POR IMPLEMENTAR
+    renderName: async (id) => { 
         const item = document.querySelector("#item-"+id)
         const itemName = item.children[0].innerHTML
+
+        return itemName
     },
 
     renderItems: async () => {
