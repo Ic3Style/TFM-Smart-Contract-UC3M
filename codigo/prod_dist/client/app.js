@@ -83,13 +83,13 @@ App = {
             //if(orderOwner == ownerAccount){}
             //<span>Owner: ${orderOwner}</span>
             let OrderElement = `
-            <div class = "card rounded-0 mb-2 order">
-                <span>Order ID: ${orderId}</span>
+            <div class = "card rounded-1 mb-2 order">
+                <span class = "titulo">Order ID: ${orderId}</span>
 
-                <span>${itemName} </span>
-                <span>Unidades: ${orderNum}</span>
-                <span>Estado: ${orderState} </span>
-                <span>Creado: ${date} </span>
+                <span class = "titulo">${itemName} </span>
+                <span class = "titulo">Unidades: ${orderNum}</span>
+                <span class = "titulo">Estado: ${orderState} </span>
+                <span class = "titulo">Creado: ${date} </span>
             </div>
         `   
             if(orderDone)
@@ -153,8 +153,8 @@ App = {
             const itemElementId = `item-${ItemId}`;
 
             let ItemElement = `
-                <div id="${itemElementId}" class = "card rounded-0 mb-2 item" onclick="handleItemClick(${ItemId})">
-                    <span>${ItemName}</span>
+                <div id="${itemElementId}" class = "card rounded-1 mb-2 item" onclick="handleItemClick(${ItemId})">
+                    <span class = "titulo">${ItemName}</span>
                     <span>Stock: ${ItemStock} uds</span>
                     <span>Precio: ${ItemPrice} €</span>
                 </div>
