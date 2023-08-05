@@ -29,6 +29,13 @@ body {
     display: flex;
     height: 100%;
     width: 100%;
+
+}
+
+#tituloMateriales{
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
 }
 
 .item{
@@ -38,7 +45,7 @@ body {
     align-items: center;
     justify-content: center;
 
-    color: white; /* Texto en color blanco */ 
+    color: white;
 
     background-color: #4062A0;
 }
@@ -109,11 +116,11 @@ body {
     justify-content: center;
     align-items: center;
 
-    display: none;
+    /*display: none;*/
   }
   
   #popUPContainer {
-    height: 70%;
+    height: 60%;
     width: 50%;
     background-color: aquamarine;
     display: flex;
@@ -121,6 +128,32 @@ body {
     justify-content: center;
     align-items: center;
   }
+
+  #orderFormPOP{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+    margin-top: 3%;
+  }
+
+  #popItemName{
+    margin-top: 10%;
+  }
+
+  .popUpLine{
+    font-size: 30px !important;
+    margin-top: 2%;
+  }
+
+  #btnCerrar{
+    position: absolute;
+
+    left: 70%;
+    top: 73%;
+  }
+
   
   /* Opcional: Estilos para el contenido del pop-up */
   #popUPContainer h3 {

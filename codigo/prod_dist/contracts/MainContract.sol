@@ -80,7 +80,7 @@ contract MainContract {
             msg.sender,
             _id_stock,
             _num,
-            "New",
+            "Nuevo",
             block.timestamp,
             false
         );
@@ -89,7 +89,7 @@ contract MainContract {
             msg.sender,
             _id_stock,
             _num,
-            "New",
+            "Nuevo",
             block.timestamp,
             false
         );
@@ -145,7 +145,7 @@ contract MainContract {
         string memory currentState = orderAux.state;
         
         
-        if (keccak256(abi.encodePacked(currentState)) == keccak256(abi.encodePacked("New"))) {
+        if (keccak256(abi.encodePacked(currentState)) == keccak256(abi.encodePacked("Nuevo"))) {
             newState = "Confirmando pedido";
         } else if (keccak256(abi.encodePacked(currentState)) == keccak256(abi.encodePacked("Confirmando pedido"))) {
             newState = "En almacen";

@@ -45,11 +45,11 @@
                     <input
                         type="text"
                         id="id_order"
-                        class="form-control bg-dark border-0 rounded-0 text-light my-4"
+                        class="form-control formAux border-0 rounded-0 my-4"
                         placeholder="Escribe el ID de la orden a modificar"
                         autofocus
                     />
-                    <button class="btn btn-primary">save</button>
+                    <button class="btn btn-primary">Aceptar</button>
                 </form>
 
                 <div class="card bg-dark centerAll titles">
@@ -67,7 +67,7 @@
             </div>
             <div class="col-md-8 bg-dark itemContainer" >
                 <div class="card bg-dark centerAll itemWindow">
-                    <h2>MATERIALES DISPONIBLES</h2>
+                    <h1 id="tituloMateriales">MATERIALES DISPONIBLES</h1>
 
                     <div id="itemList" class="list"></div>
                 </div>
@@ -76,24 +76,24 @@
     </div>
 
     <div id="popUPBG">
-        <div id="popUPContainer">
+        <div id="popUPContainer" class="rounded-2 bg-dark">
           <!-- Contenido del pop-up -->
           <p id="popItemID"></p>
-          <h3 id="popItemName">Este es el párrafo generico de NOMBRE.</h3>
-          <p id="popItemStock">Este es el párrafo generico de STOCK.</p>
-          <p id="popItemPrice">Este es EL párrafo generico de PRICE.</p>
-          <form id="orderFormPOP" class="card card-body bg-dark centerAll titles">
+          <h1 id="popItemName" >Este es el párrafo generico de NOMBRE.</h3>
+          <p id="popItemStock" class="popUpLine">Este es el párrafo generico de STOCK.</p>
+          <p id="popItemPrice" class="popUpLine">Este es EL párrafo generico de PRICE.</p>
+          <form id="orderFormPOP" class="centerAll titles bg-dark">
             <h4>Indica el número de unidades para tu pedido</h4>
             <input
                 type="text"
                 id="num_stock"
-                class="form-control bg-dark border-0 rounded-0 text-light my-4"
+                class="form-control border-0 rounded-0 my-4 "
                 placeholder="Escribe el número de unidades"
                 autofocus
             />
             <button class="btn btn-primary">Confirmar</button>
             </form>
-          <button onclick="closeModal()">Cerrar</button>
+          <button id="btnCerrar" class="btn btn-primary" onclick="closeModal()">Cerrar</button>
         </div>
     </div>
     
