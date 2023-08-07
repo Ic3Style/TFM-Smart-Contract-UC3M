@@ -1,5 +1,5 @@
 App = {
-
+    
     contracts: {},
     
     init: async () => {
@@ -79,6 +79,7 @@ App = {
 
             const itemName = await App.renderName(orderIdStock)
             const date = await App.renderDate(orderCreatedAt)
+            
 
             //if(orderOwner == ownerAccount){}
             //<span>Owner: ${orderOwner}</span>
@@ -87,6 +88,7 @@ App = {
                 <span class = "titulo">Order ID: ${orderId}</span>
 
                 <span class = "titulo">${itemName} </span>
+
                 <span class = "titulo">Unidades: ${orderNum}</span>
                 <span class = "titulo">Estado: ${orderState} </span>
                 <span class = "titulo">Creado: ${date} </span>
@@ -96,10 +98,10 @@ App = {
             html2 += OrderElement
             else
             html += OrderElement;
-
+            //<img class = "img_item" src = {${img_ladrillo}} 
             //console.log(order)
         }
-
+        
         
         
         document.querySelector('#orderList').innerHTML = html;
@@ -133,6 +135,33 @@ App = {
         return formattedDate;
     },
 
+    getUrlIMG: (id) => {
+        const imageUrls = {
+            0: "./img/ladrillo_600x600.png",
+            4: "./img/azulejo.jpg",
+            1: "./img/bloque_cemento.png",
+            2: "./img/bloque_hormigon.jpg",
+            13: "./img/contrachapado.jpg",
+            19: "./img/grava.jpg",
+            17: "./img/herramientas.jpg",
+            7: "./img/aislante_termico.jpg",
+            16: "./img/pegamento.png",
+            9: "./img/piedras.jpg",
+            3: "./img/pintura.jpg",
+            12: "./img/placa_hierro.jpg",
+            11: "./img/puerta.jpg",
+            5: "./img/tableros_madera.jpg",
+            15: "./img/teja.jpg",
+            18: "./img/tela_asfaltica.jpg",
+            8: "./img/tornillo.jpg",
+            14: "./img/tubo_cobre.jpg",
+            6: "./img/tubos_pvc.jpg",
+            10: "./img/ventana.jpg"
+        };
+    
+        return imageUrls[id] || ""; // Devuelve la URL de la img o una cadena vacía si no se encuentra
+    },
+
     renderItems: async () => {
 
         const itemCounter = await App.MainContract.itemCounter()
@@ -151,10 +180,12 @@ App = {
             const ItemPrice = Item[3]
 
             const itemElementId = `item-${ItemId}`;
+            const urlImg = App.getUrlIMG(ItemId);
 
             let ItemElement = `
                 <div id="${itemElementId}" class = "card rounded-1 mb-2 item" onclick="handleItemClick(${ItemId})">
                     <span class = "titulo">${ItemName}</span>
+                    <img class = "img_item" src="${urlImg}" alt="img_item" />
                     <span>Stock: ${ItemStock} uds</span>
                     <span>Precio: ${ItemPrice} €</span>
                 </div>

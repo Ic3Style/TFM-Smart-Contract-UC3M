@@ -118,6 +118,13 @@ body {
 
     display: none;
   }
+
+.img_item{
+  margin-top: 2%;
+  margin-bottom: 1%;
+  height: 130px;
+  width: 130px;
+}
   
   #popUPContainer {
     height: 60%;
