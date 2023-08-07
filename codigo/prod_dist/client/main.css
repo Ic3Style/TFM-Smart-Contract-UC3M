@@ -47,7 +47,8 @@ body {
 
     color: white;
 
-    background-color: #4062A0;
+    background-color: #355081;
+    
 }
 
 .item:hover{
@@ -72,7 +73,7 @@ body {
     /*background-color: red;*/
     width: 100%;
 
-    background-color: #57B469;
+    background-color: #68b177;
 }
 
 #orderList, #orderListDone{
@@ -125,9 +126,16 @@ body {
   height: 130px;
   width: 130px;
 }
+
+.img_pop{
+  margin-top: 2%;
+  margin-bottom: 1%;
+  height: 230px;
+  width: 230px;
+}
   
   #popUPContainer {
-    height: 60%;
+    height: 78%;
     width: 50%;
     background-color: aquamarine;
     display: flex;
@@ -142,7 +150,7 @@ body {
     justify-content: center;
 
     flex-direction: column;
-    margin-top: 3%;
+    margin-top: 0%;
   }
 
   #popItemName{
@@ -151,14 +159,14 @@ body {
 
   .popUpLine{
     font-size: 30px !important;
-    margin-top: 2%;
+    margin-top: 1%;
   }
 
   #btnCerrar{
     position: absolute;
 
     left: 70%;
-    top: 73%;
+    top: 82%;
   }
 
   

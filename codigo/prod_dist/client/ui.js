@@ -44,8 +44,9 @@
 
     const item = document.querySelector("#item-"+itemId);
     const itemName = item.children[0].innerHTML;
-    const itemStock = item.children[1].innerHTML;
-    const itemPrice = item.children[2].innerHTML;
+    const itemImgUrl = item.children[1].getAttribute("src");
+    const itemStock = item.children[2].innerHTML;
+    const itemPrice = item.children[3].innerHTML;
 
     const auxItemPrice = parseInt(itemPrice.slice(8, -2))
 
@@ -67,6 +68,10 @@
 
     document.querySelector('#popItemID').innerHTML = itemId;
     document.querySelector('#popItemName').innerHTML = itemName;
+
+    const popItemImg = document.querySelector('#popItemImg');
+    popItemImg.setAttribute("src", itemImgUrl);
+
     document.querySelector('#popItemStock').innerHTML = "Stock Disponible: "+itemStock.slice(6);
     document.querySelector('#popItemPrice').innerHTML = "Precio Unitario: "+itemPrice.slice(7) +" / "+ethPrice +" ETH";
     
