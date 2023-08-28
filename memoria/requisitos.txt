@@ -2,29 +2,30 @@ Requisitos
 -----------
 
 Capacidad:
- - Se debe poder ver la cartera virtual del usuario
- - Se debe poder realizar pedidos usando la interfaz
- - Se debe ver el precio actualizado en ETH y EURO
- - Se debe poder ver el stock actualizado en todo momento
- - Se debe poder ver el estado actual de cada pedido
- - Se debe poder modificar el estado de un pedido
- - Se debe poder ver la lista de pedidos activos
- - Se debe poder ver la lista de pedidos finalizados
- - Se debe poder ver un resumen de la transacción antes de confirmar el pago.
- - Se debe poder ver el coste asociado a las transacciones
- - Se debe poder conectar Metamask a la interfaz web
- - Se debe poder ver el detalle de cada item
- - Se debe poder visualizar la cadena de bloques
- - Se debe poder ver los detalles de la transacción de cada bloque
+ 1- Se debe poder ver la cartera virtual del usuario
+ 2- Se debe poder realizar pedidos usando la interfaz
+ 3- Se debe ver el precio actualizado en ETH y EURO
+ 4- Se debe poder ver el stock actualizado en todo momento
+ 5- Se debe poder ver el estado actual de cada pedido
+ 6- Se debe poder modificar el estado de un pedido
+ 7- Se debe poder ver la lista de pedidos activos
+ 8- Se debe poder ver la lista de pedidos finalizados
+ 9- Se debe poder ver un resumen de la transacción antes de confirmar el pago.
+ 10- Se debe poder ver el coste asociado a las transacciones
+ 11- Se debe poder conectar Metamask a la interfaz web
+ 12- Se debe poder ver el detalle de cada item
+ 13- Se debe poder visualizar la cadena de bloques
+ 14- Se debe poder ver los detalles de la transacción de cada bloque
+ 15- Se debe poder ver la fecha de creación de cada pedido
  
 
 Restricción:
- - Los contratos inteligentes tienen que ser definidos en Sol.
- - El codigo tiene que ser escrito en JS.
- - Se tiene que usar una Blockchain que ejecute sobre ETH.
- - Se debe poder lanzar la Web desde el entorno local usando NPM
- - Se debe usar ETH como moneda de pago
- - Se debe usar Metamask como billetera digital.
- - No se puede cancelar un pedido.
- - La interfaz debe ser creada usando CSS y/o Bootstrap
- - DApp
+ 1- Los contratos inteligentes tienen que ser definidos en Sol.
+ 2- El codigo tiene que ser escrito en JS.
+ 3- Se tiene que usar una Blockchain que ejecute sobre ETH.
+ 4- Se debe poder lanzar la Web desde el entorno local usando NPM
+ 5- Se debe usar ETH como moneda de pago
+ 6- Se debe usar Metamask como billetera digital.
+ 7- No se puede cancelar un pedido.
+ 8- La interfaz debe ser creada usando CSS y/o Bootstrap
+ 9- DApp

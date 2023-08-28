@@ -1,0 +1,39 @@
+Requisitos Funcionales
+-----------------------
+
+1- La aplicación deberá contener un campo con la dirección de la cartera virtual del usuario que inicie sesión.
+2- La aplicación deberá resaltar el material o pedido sobre el que el ratón esté encima
+2,4,12- Al clicar en un material, la aplicación deberá abrir una ventana emergente con los datos específicos del material, permitiendo realizar el pedido desde ahí
+2,4,12- En la ventana emergente de cada material, se deberá poder insertar un número entero para seleccionar el número de unidades para el pedido
+3,12- En la ventana emergente de cada material, deberá ser indicando el precio unitario en Euros y su conversión en tiempo real a ETH
+4,12- En cada material deberá aparecer el stock disponible en ese momento, el cual se actualizará cada vez que se realice un pedido
+12- Cada material deberá contener una imagen representativa del producto vendido
+12- Cada material deberá contener las dimensiones reales del producto y el número de unidades que tiene el lote, si aplica
+5,7- En la interfaz deberá ser posible ver una lista con todos los pedidos activos del usuario que ha iniciado sesión
+5,8- En la interfaz deberá ser posible ver una lista con todos los pedidos finalizados del usuario que ha iniciado sesión
+7,8- Cada pedido realizado deberá estar en la interfaz con los datos referentes al pedido.
+15 - Cada pedido deberá contener la fecha exacta de su creación
+15 - Todas las fechas de la aplicación contendrán el formato "dd/MM/yyyy hh:mm:ss"
+5- Cada pedido deberá contener el estado en el que se encuentre, pudiendo este ser "Nuevo", "Confirmando pedido", "En almacén", "En camino" o "Entregado"
+6- La aplicación debe contener una herramienta de administrado que permita modificar el estado de un pedido al siguiente que le corresponda
+6- Los pedidos deberán ser identificados con un ID, que será el que se use para la herramienta de administrador de cambio de estado
+6- La herramienta de modificación de estados debe abarcar desde el estado Nuevo al estado Entregado pasando por todos los demas
+8- Un pedido en estado Entregado deberá moverse automáticamente de la lista de pedidos activos a la lista de pedidos finalizados.
+10- La extensión de Metamask deberá activarse en cada transacción para confirmar el proceso con los datos correspondientes antes de ejecutarse
+11- La extensión de Metamask deberá solicitar un inicio de sesión al abrir la web para poder usar el servicio
+13- La herramienta Ganache deberá permitir al usuario visualizar el estado de la cadena de bloques en cualquier momento
+13- La herramienta Ganache deberá mostrar los contratos inteligentes cargados, con todas las transacciones y detalles de cada uno
+14- La herrammienta Ganache deberá permitir al usuario ver en detalle cada bloque registrado
+14- La herramienta Ganache deberá permitir visualizar todos los eventos ocurridos durante una transacción.
+
+Requisitos no Funcionales
+---------------------------
+1- El código de los contratos inteligentes deberá ser escrito usando el lenguaje Solidity
+2- El código de la aplicación deberá ser escrito usando el lenguaje JavaScript
+3- La aplicación deberá ser creada con una Blockchain creada en Ganache
+4- La aplicación deberá ser gestionada usando Node Project Manager
+5- La aplicación deberá usar Ethereum como criptomoneda de pago para las transacciones
+6- La aplicación deberá usar Metamask como gestor de carteras virtuales para conectar la billetera del usuario
+7- La aplicación no deberá permitir cancelar un pedido ya realizado
+8- La aplicación deberá utilizar CSS como lenguaje para diseñar la interfaz, puediendo usar Bootstrap para el proceso
+9 - La aplicación deberá ser descentralizada
