@@ -19,7 +19,7 @@ Requisitos Funcionales
 6- Los pedidos deberán ser identificados con un ID, que será el que se use para la herramienta de administrador de cambio de estado
 6- La herramienta de modificación de estados debe abarcar desde el estado Nuevo al estado Entregado pasando por todos los demas
 8- Un pedido en estado Entregado deberá moverse automáticamente de la lista de pedidos activos a la lista de pedidos finalizados.
-10- La extensión de Metamask deberá activarse en cada transacción para confirmar el proceso con los datos correspondientes antes de ejecutarse
+9,10- La extensión de Metamask deberá activarse en cada transacción para confirmar el proceso con los datos correspondientes antes de ejecutarse
 11- La extensión de Metamask deberá solicitar un inicio de sesión al abrir la web para poder usar el servicio
 13- La herramienta Ganache deberá permitir al usuario visualizar el estado de la cadena de bloques en cualquier momento
 13- La herramienta Ganache deberá mostrar los contratos inteligentes cargados, con todas las transacciones y detalles de cada uno
