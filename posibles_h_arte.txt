@@ -1,8 +1,0 @@
-posibles temas de h. del arte:
-
--ganache y otros programas
--solidity
--migraciones
--dapp
--Metamask
--Bootstrap
