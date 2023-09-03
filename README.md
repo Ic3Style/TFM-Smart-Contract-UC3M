@@ -2,7 +2,8 @@
 
 ## POR FAVOR, LEER ESTE DOCUMENTO ANTES DE COPIAR EL REPOSITORIO.
 
-En este repositorio se encuentra el código necesario para ejecutar el Tabajo de Fin de Máster realizado por Adrián Sanz Gómez para el Máster en Ingeniería Informática de la universidad Carlos III de Madrid. La guía de desplique de la aplicación se encuentra en la memoría técnica del proyecto, disponible también en este repositorio, apartado 4.6. Guía de Despliegue.
+En este repositorio se encuentra el código necesario para ejecutar el Tabajo de Fin de Máster realizado por Adrián Sanz Gómez para el Máster en Ingeniería Informática de la universidad Carlos III de Madrid. Todo el contenido del proyecto se encuentra en la rama Master.
+La guía de desplique de la aplicación se encuentra en la memoría técnica del proyecto, disponible también en este repositorio, apartado 4.6. Guía de Despliegue.
 
 
 # Definición de un proceso de compra y distribución de productos a través de Smart Contracts
