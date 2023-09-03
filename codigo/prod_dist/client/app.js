@@ -205,6 +205,8 @@ App = {
         })
         console.log("Order created: ")
         console.log(result.logs[0].args)
+
+        App.reloadPage()
     },
 
     changeOrderStatus: async (orderID) => {
@@ -212,6 +214,8 @@ App = {
             from: App.account
         })
         console.log("Status changed")
+
+        App.reloadPage()
     },
 
     getEthEurRate: async () =>  {
@@ -226,7 +230,15 @@ App = {
           console.error('Error fetching ETH/EUR rate:', error);
           return null;
         }
-      }
+      },
+
+    reloadPage : () => {
+    // Usar setTimeout dentro de la función de flecha
+    setTimeout(() => {
+        location.reload();
+    }, 2000); // Espera 3 segundos antes de recargar
+    }
+
 
 }
 

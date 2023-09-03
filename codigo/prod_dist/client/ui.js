@@ -11,6 +11,8 @@
     
 
     App.createOrder( orderForm["id_stock"].value, orderForm["num_stock"].value);
+
+
  })
 
  statusForm.addEventListener("submit", e => {
@@ -21,6 +23,7 @@
     )
     
     App.changeOrderStatus(statusForm["id_order"].value);
+   
  })
 
  orderFormPOP.addEventListener("submit", e => {
@@ -35,6 +38,7 @@
 
     App.createOrder( itemID, orderFormPOP["num_stock"].value);
     closeModal();
+
  })
 
  async function handleItemClick(itemId) {
